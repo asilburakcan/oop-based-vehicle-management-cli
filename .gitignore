@@ -1,0 +1,13 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.class
+
+# Virtual Environment
+venv/
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
