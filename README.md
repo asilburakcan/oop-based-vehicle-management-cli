@@ -140,15 +140,6 @@ When you run the program, it creates:
 - Python 3.x
 - sqlite3 module (included with Python)
 - uuid module (included with Python)
-
-## Current Limitations
-
-- Only soft delete is implemented (records are marked as deleted, not removed)
-- Report function shows only one metric (highest km)
-- No user authentication
-- No logging system
-- No service status tracking (whether vehicle is currently in service)
-
 ---
 
 # Araç Servis Yönetim Sistemi
@@ -286,14 +277,6 @@ Programı çalıştırdığınızda şunları oluşturur:
 - Python 3.x
 - sqlite3 modülü (Python ile birlikte gelir)
 - uuid modülü (Python ile birlikte gelir)
-
-## Mevcut Kısıtlamalar
-
-- Sadece soft delete uygulanmıştır (kayıtlar silinmiş işaretlenir, kaldırılmaz)
-- Rapor fonksiyonu sadece bir metrik gösterir (en yüksek km)
-- Kullanıcı kimlik doğrulaması yoktur
-- Logging sistemi yoktur
-- Servis durumu takibi yoktur (araç şu anda serviste mi değil mi)
 
 ## License
 
