@@ -1,13 +1,53 @@
-# Byte-compiled / optimized / DLL files
+# Ignore everything
+*
+
+# But not these files and directories
+!.gitignore
+!app.py
+!README.md
+!LICENSE
+
+# Python cache and compiled files
 __pycache__/
 *.py[cod]
-*.class
+*$py.class
+*.so
+.Python
 
-# Virtual Environment
+# Virtual environment
 venv/
+env/
+ENV/
+.venv
 
-# IDE
+# Database files (SQLite)
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# IDE and editor files
 .vscode/
-
-# OS
+.idea/
+*.swp
+*.swo
+*~
 .DS_Store
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+
+# Test and example files
+test_*.py
+*_test.py
+*_example.py
+claude_output.py
+log_*.py
+panel_*.py
+basit_*.py
+
+# Logs
+*.log
+logs/
